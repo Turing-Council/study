@@ -1,6 +1,6 @@
 # ADR-003: Keycloak as the council identity broker
 
-- **Status:** Accepted
+- **Status:** Accepted; config location (`infra/keycloak/`) superseded by [ADR-008](008-keycloak-config-in-identity-repo.md)
 - **Date:** 2026-11-24
 - **Related Issue / Requirement:** M0 Keycloak sign-in
 
